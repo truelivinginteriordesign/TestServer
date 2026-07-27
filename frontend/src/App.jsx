@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import ContactForm from './ContactForm'
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:4000'
 
@@ -52,6 +53,8 @@ function App() {
           {JSON.stringify(apiStatus.data, null, 2)}
         </pre>
       )}
+
+      <ContactForm />
     </div>
   )
 }
